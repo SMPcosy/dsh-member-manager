@@ -1,8 +1,8 @@
 {
   "name": "dsh-member-manager",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "type": "module",
-  "description": "Manage the DSH member roster from a local registry overlay AND run members like a company: departments, order dispatch, attempt credentials, audit ledger and cost accounting on top of ctx.agents/subagents — no native team layer required.",
+  "description": "ARCHIVED (final docs-only release v0.5.4): legacy DSH 0.2.x roster/company plugin. Superseded by DSH 0.4 native subagents and Agent Teams. No maintenance; not compatible with DSH 0.3/0.4.",
   "keywords": [
     "deepseek-harness",
     "dsh",

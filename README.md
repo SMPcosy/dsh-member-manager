@@ -6,7 +6,7 @@
 
 **给 DeepSeek Harness（DSH）加一层可运行的公司化组织**：部门与工号、M/P 双通道等级、工单派工与验收、任务图（DAG）并行派发、审计与成本归因；名册覆盖层负责显示名 / 岗位 / 职责 / 技能 / 模型覆盖。
 
-`dsh-member-manager` · **v0.5.3** · MIT · Node ≥ 22.19 · 零运行时依赖
+`dsh-member-manager` · **v0.5.4（最终版）** · MIT · Node ≥ 22.19 · 零运行时依赖
 
 > 新手先看 [docs/28-新手使用教程.md](./docs/28-新手使用教程.md)。
 
@@ -14,6 +14,13 @@
 Click a heading below to view **English** or **中文** .
 
 </div>
+
+> [!IMPORTANT]
+> **停更归档 · v0.5.4（2026-12-27）**  
+> 本项目已停止维护：GitHub 仓库归档、npm 包标记弃用，不再提供功能、修复或 DSH 新版本适配。DSH `0.4.0-rc.1` 的原生 subagent 模型选择、可继续子代理与 Agent Teams 共享任务板，已经覆盖本插件原来的核心控制面。`v0.5.4` 只更新公告与元数据，运行时代码同 `v0.5.3`；`engines.dsh` 仍为 `>=0.2.1-rc.1 <0.3.0`，**不承诺兼容 DSH 0.3/0.4**。升级到 0.4 前请先卸载本插件；数据留在 `~/.dsh/storages/member-manager/`。  
+> **为什么归档、原生 subagent 现在有多强、如何迁移 → [docs/33-停更归档公告.md](./docs/33-停更归档公告.md)**
+>
+> **Archived & deprecated · v0.5.4 (2026-12-27).** No further features, fixes, or new DSH compatibility. DSH `0.4.0-rc.1` now covers the core control plane natively with per-delegation subagent model selection, continuable/nameable agents and the Agent Teams shared task board. `v0.5.4` is documentation/metadata only; runtime code is identical to `v0.5.3`. `engines.dsh` remains `>=0.2.1-rc.1 <0.3.0` — **not compatible with DSH 0.3/0.4**. Uninstall before upgrading to 0.4; local data stays in `~/.dsh/storages/member-manager/`. See [the archive notice](./docs/33-停更归档公告.md) for why and how to migrate.
 
 ---
 
@@ -86,7 +93,7 @@ Click a heading below to view **English** or **中文** .
 **方式 A：npm（`dsh-member-manager`）**
 
 ```bash
-dsh plugin --profile desktop add dsh-member-manager@0.5.3
+dsh plugin --profile desktop add dsh-member-manager@0.5.4
 ```
 
 **方式 B：本地源码**
@@ -273,7 +280,7 @@ MIT（见 [LICENSE](./LICENSE)）；第三方许可见 [THIRD-PARTY-NOTICES.md](
 
 **A runnable "company" layer for DeepSeek Harness (DSH)**: departments and employee codes, dual M/P career channels, order dispatch with accept/report/review, task-graph (DAG) parallel dispatch, an audit trail and cost attribution. A roster overlay keeps display names, titles, duties, skills and per-member model overrides.
 
-- Version **0.5.3** · MIT · Node ≥ 22.19 · zero runtime dependencies
+- Version **0.5.4 (final)** · MIT · Node ≥ 22.19 · zero runtime dependencies
 - Data: `~/.dsh/storages/member-manager/`
 - Entry points: Settings → "Member Manager" panel; `member_*` (16) and `company_*` (14) host tools
 
@@ -333,7 +340,7 @@ MIT（见 [LICENSE](./LICENSE)）；第三方许可见 [THIRD-PARTY-NOTICES.md](
 **Option A — npm (`dsh-member-manager`)**
 
 ```bash
-dsh plugin --profile desktop add dsh-member-manager@0.5.3
+dsh plugin --profile desktop add dsh-member-manager@0.5.4
 ```
 
 **Option B — local source**
